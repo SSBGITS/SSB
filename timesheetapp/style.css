@@ -1,0 +1,315 @@
+/* Reset bawaan browser */
+* {
+  margin: 0; /* hilangkan margin default */
+  padding: 0; /* hilangkan padding default */
+  box-sizing: border-box; /* hitung ukuran termasuk border & padding */
+  font-family: sans-serif;
+}
+
+html,
+body {
+  height: 100%; /* pastikan body juga full */
+  overflow: hidden; /* cegah scrollbar */
+}
+
+.box {
+  background-color: white; /* warna kotaknya */
+  padding: 20px; /* ruang dalam kotak */
+  margin: 10px; /* jarak antar kotak */
+  border-radius: 8px; /* sudut kotak melengkung */
+  text-align: center; /* teks di tengah */
+  flex: 1; /* biar kotak fleksibel ukurannya */
+}
+
+/* ===== CONTAINER HORIZONTAL ===== */
+.container-horizontal {
+  display: flex; /* aktifkan flexbox */
+  flex-direction: row; /* atur isinya sejajar ke samping (horizontal) */
+  background-color: rgb(255, 255, 255); /* warna latar container */
+  padding: 10px; /* ruang dalam container */
+  border-radius: 12px; /* sudut container melengkung */
+  max-width: 100%; /* maksimal lebar container */
+  max-height: 100%;
+  margin: auto; /* biar posisinya ke tengah layar */
+  width: 100vw; /* penuh lebar layar */
+  height: 100vh; /* penuh tinggi layar */
+  justify-content: center; /* isi sejajar ke tengah secara horizontal */
+  align-items: center; /* isi sejajar ke tengah secara vertical */
+  border-color: rgb(209, 204, 204);
+  border-style: solid;
+  border-width: 2px;
+  gap: 10px;
+}
+.container-horizontal-child {
+  display: flex; /* aktifkan flexbox */
+  flex-direction: row; /* atur isinya sejajar ke samping (horizontal) */
+  background-color: rgb(255, 255, 255); /* warna latar container */
+  padding: 20px; /* ruang dalam container */
+  border-radius: 12px; /* sudut container melengkung */
+  margin: auto; /* biar posisinya ke tengah layar */
+  width: 100%; /* ikut lebar parent */
+  /*height: 100%;      /* biar tinggi menyesuaikan isi */
+  justify-content: center; /* isi sejajar ke tengah secara horizontal */
+  align-items: center; /* isi sejajar ke tengah secara vertical */
+  border-color: rgb(209, 204, 204);
+  border-style: solid;
+  border-width: 2px;
+  gap: 10px;
+  flex: 1;
+}
+
+/* ===== CONTAINER VERTICAL ===== */
+.container-vertical {
+  display: flex; /* aktifkan flexbox */
+  flex-direction: column; /* atur isinya sejajar ke samping (horizontal) */
+  background-color: rgb(255, 255, 255); /* warna latar container */
+  padding: 5px; /* ruang dalam container */
+  border-radius: 12px; /* sudut container melengkung */
+  max-width: 100%; /* maksimal lebar container */
+  max-height: 100%;
+  margin: auto; /* biar posisinya ke tengah layar */
+  width: 100vw; /* penuh lebar layar */
+  height: 100vh; /* penuh tinggi layar */
+  justify-content: center; /* isi sejajar ke tengah secara horizontal */
+  align-items: center; /* isi sejajar ke tengah secara vertical */
+  border-color: rgb(209, 204, 204);
+  border-style: solid;
+  border-width: 2px;
+  gap: 10px;
+}
+.container-vertical-child {
+  display: flex; /* aktifkan flexbox */
+  flex-direction: column; /* atur isinya sejajar ke samping (horizontal) */
+  background-color: rgb(255, 255, 255); /* warna latar container */
+  padding: 15px; /* ruang dalam container */
+  border-radius: 12px; /* sudut container melengkung */
+  margin: auto; /* biar posisinya ke tengah layar */
+  width: 100%; /* ikut lebar parent */
+  height: 100%; /* biar tinggi menyesuaikan isi */
+  justify-content: center; /* isi sejajar ke tengah secara horizontal */
+  align-items: center; /* isi sejajar ke tengah secara vertical */
+  border-color: rgb(209, 204, 204);
+  border-style: solid;
+  border-width: 2px;
+  gap: 5px;
+}
+
+.container-title-horizontal {
+  display: flex;
+  padding: 20px;
+  width: 100%;
+  height: 15vh;
+  flex-direction: row;
+  background-color: rgb(233, 219, 202);
+  border-radius: 12px;
+  border-color: rgb(209, 204, 204);
+  border-style: solid;
+  border-width: 2px;
+}
+.button-utama {
+  background-color: #007bff; /* warna dasar biru */
+  color: white; /* teks putih */
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100px;
+  min-width: 1px;
+  padding: 12px 24px; /* ruang dalam: atas/bawah 12px, kiri/kanan 24px */
+  border: none; /* hilangkan garis bawaan tombol */
+  border-radius: 8px; /* sudut melengkung */
+  cursor: pointer; /* kursor jadi tangan saat hover */
+  font-size: 16px; /* ukuran teks */
+  font-weight: bold; /* teks agak tebal */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* bayangan tombol */
+  transition: all 0.3s ease; /* animasi halus saat hover */
+}
+
+.button-utama.full {
+  width: 100%; /* tombol isi penuh container */
+  height: 100%;
+  display: flex; /* aktifkan flexbox di dalam tombol */
+  justify-content: center; /* teks di tengah horizontal */
+  align-items: center; /* teks di tengah vertical */
+}
+
+.button-utama:hover {
+  background-color: #0056b3; /* warna lebih gelap saat hover */
+  transform: translateY(-2px); /* tombol naik sedikit */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3); /* bayangan lebih tebal */
+}
+
+/* Efek saat ditekan (active) */
+.button-utama:active {
+  transform: translateY(0); /* tombol kembali rata */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* bayangan lebih kecil */
+}
+
+.form-box {
+  width: 100%;
+  flex: 3;
+  /*max-width: 100%;            /* biar nggak terlalu lebar */
+  margin: 5px auto; /* tengah layar */
+  padding: 10px;
+  border: 2px solid #007bff; /* border kotak utama */
+  border-radius: 10px;
+  background: #f9f9f9;
+  display: flex;
+  flex-direction: column; /* isi kotaknya ditumpuk ke bawah */
+  gap: 15px; /* jarak antar row */
+}
+
+.row {
+  display: flex; /* label dan value sejajar ke samping */
+  justify-content: space-between; /* label di kiri, value di kanan */
+  align-items: center; /* vertikal rata tengah */
+  padding: 10px;
+  border-bottom: 1px solid #ddd; /* garis pemisah antar row */
+  height: 100%;
+}
+
+.row:last-child {
+  border-bottom: none; /* hapus garis di row terakhir */
+  height: 100%;
+}
+
+.label {
+  flex: 1; /* bagian label fleksibel */
+  width: 200px;
+  font-weight: bold; /* tebal */
+  color: #333;
+  font-size: 15px;
+  height: 100%;
+}
+
+.value {
+  flex: 2; /* bagian isi lebih lebar dari label */
+  color: #555;
+  text-align: left; /* teks isi rata kiri */
+  word-wrap: break-word; /* kalau teks panjang bisa turun baris */
+  font-size: 15px;
+  height: 100%;
+  padding-left: 10px;
+}
+
+.gallery {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+  margin: 10px;
+  flex: 1; /* atur tinggi maksimal */
+  overflow-y: auto; /* kasih scroll vertikal */
+  overflow-x: hidden;
+  box-sizing: border-box; /* padding ikut hitung ukuran */
+}
+
+.gallery-header {
+  display: flex;
+  height: 20px;
+  border: solid;
+  border-radius: 10px;
+  gap: 10px;
+  font-weight: bold;
+  padding: 10px;
+}
+.item {
+  display: flex;
+  flex: 0 0 auto;
+  width: 100%;
+  gap: 5px;
+  border: 1px solid #ccc;
+  flex-direction: row;
+  border-radius: 10px;
+  padding: 5px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  font-size: 15px;
+}
+.textbox {
+  display: flex;
+  flex: 0 0 auto; /* biar rata lebar */
+  padding: 5px;
+  height: 50px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  text-align: center; /* tambahan untuk teks multiline */
+  background: #fff;
+}
+
+.textbox.order {
+  flex: 2; /* lebih lebar */
+  max-width: 150px;
+
+  border-color: #007bff;
+}
+.textbox.seq {
+  flex: 1;
+  max-width: 50px;
+
+  border-color: #28a745;
+}
+.textbox.hrs {
+  flex: 1;
+  max-width: 70px;
+  border-color: #ffc107;
+}
+.textbox.act {
+  flex: 3;
+  border-color: #dc3545;
+}
+.textbox.wct {
+  flex: 1;
+  border-color: #079949;
+  max-width: 75px;
+  font-size: 13px;
+}
+
+.textinput {
+  width: 100%;
+  min-height: 44px;             /* tinggi fleksibel */
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 1.4;
+  background: #fff;
+  color: #222;
+  transition: border-color .2s, box-shadow .2s;
+  resize: vertical;             /* textarea bisa diubah tinggi */
+  box-sizing: border-box;
+  flex: 4;
+}
+
+#preview {
+  display: none;                /* default hidden */
+  position: fixed;
+  inset: 0;                     /* full screen */
+  background: rgba(0,0,0,0.8);  /* gelap */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* box kamera di tengah */
+.preview-box {
+  background: #000;
+  padding: 10px;
+  border-radius: 12px;
+  width: 100vw;
+  max-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* video biar responsive */
+#video {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}

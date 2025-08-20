@@ -1,0 +1,29 @@
+* {
+  margin: 0; /* hilangkan margin default */
+  padding: 0; /* hilangkan padding default */
+  box-sizing: border-box; /* hitung ukuran termasuk border & padding */
+  font-family: Arial, sans-serif;
+}
+html,
+body {
+  height: 100%; /* pastikan body juga full */
+  overflow: hidden; /* cegah scrollbar */
+}
+
+.container{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(230, 216, 198);
+    flex-direction: column;
+}
+
+.containerchild1{
+    flex:1;
+    background-color: aqua;
+    
+}
+.containerchild3{
+    flex:5;
+    background-color: rgb(28, 134, 134);
+}

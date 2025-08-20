@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../web react"
+		},
+		{
+			"path": "../TIMESHEET/timesheetapp"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "WEB LATIHAN"
+	}
+}
